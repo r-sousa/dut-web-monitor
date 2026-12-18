@@ -578,6 +578,23 @@
     "content_hash": "sha256:97814e78ada207e1b097abe24631482b53b1b130eb040ce299e05bc108302cfd"
   },
   {
+    "external_id": "dut-event-dut-city-panel-valencia-feeca5da35",
+    "content_type": "event",
+    "title": "DUT City Panel in Valencia",
+    "canonical_url": "https://dutpartnership.eu/events/dut-city-panel-valencia",
+    "start_date": "2026-04-26",
+    "end_date": "2026-04-28",
+    "date_text": "26 Apr – 28 Apr 2026",
+    "time_text": "00.00 – 00.00 (CET)",
+    "location": "Spain",
+    "mode": "on-site",
+    "registration_url": "https://w1iaayk2tp.ungapped.io/Surveys/505d2280-3ac4-456e-a45b-bb3c97abf21b",
+    "description_excerpt": "Date 26 Apr – 28 Apr 2026 Time 00.00 – 00.00 (CET) Location Spain",
+    "source_status": "active",
+    "retrieved_at": "2026-12-18T12:56:43Z",
+    "content_hash": "sha256:ab59d90afd4330867dfb3f804cf5a32391ec984f56638de33860f9db9a3e3fbc"
+  },
+  {
     "external_id": "dut-event-dut-city-panel-vienna-283295542f",
     "content_type": "event",
     "title": "DUT City Panel Vienna",

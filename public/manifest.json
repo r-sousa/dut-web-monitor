@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "dataset_version": "2026-11-25T17:20:57Z",
-  "generated_at": "2026-11-25T17:20:57Z",
-  "dataset_hash": "sha256:f839bf090368bc623acb93fb1fa05a98f61f9d57fcd410feec753c827ae39b54",
+  "dataset_version": "2026-12-18T12:56:43Z",
+  "generated_at": "2026-12-18T12:56:43Z",
+  "dataset_hash": "sha256:7298f39a97b4ae1ac10c1b322d6aab7520d5398611db99ff85b61d2ddfbabb4f",
   "status": "valid",
   "changed_datasets": [
     "events",
@@ -11,7 +11,7 @@
   ],
   "record_counts": {
     "calls": 5,
-    "events": 106,
+    "events": 107,
     "news": 95,
     "publications": 26,
     "webinars": 47,
@@ -19,7 +19,7 @@
   },
   "dataset_hashes": {
     "calls": "sha256:f2ee3aaaf50b4c1c701640392462113a0b3385aa0e6059fc4a110dde436955b7",
-    "events": "sha256:ba34173d7842deb8a65d1d337c4296e6273aec1359004487da8d0f97206f76f3",
+    "events": "sha256:4b89f5f52d3a4a88a4ebdaee3aba0726958dcf3a8a45a11d34f6a6582f4995d1",
     "news": "sha256:d19364bc0bf76563f4975d1ec5a1b8039f5349d8c3ce21fe8d53207b4e77ca6f",
     "publications": "sha256:a824901100a1ea6132138d2611c5192f1c34285ed3064d51172e1fa724eaa25f",
     "webinars": "sha256:e002ad3e8c69f5b842c8cb6764ba8fb4be03d4aafe1add6420d50d3ebf80e903",
